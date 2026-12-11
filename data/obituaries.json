@@ -1,5 +1,37 @@
 [
  {
+  "slug": "david-theodore-blackman",
+  "name": "David Theodore Blackman",
+  "age": 78,
+  "address": "Rowan’s Park, St. George",
+  "occupation": "Retired Maintenance Officer of the Child Care Board.",
+  "died": "2026-11-27",
+  "diedText": "Friday, November 27th, 2026",
+  "service": "Friday, December 11th, 2026 at 10:00am",
+  "venue": "The People’s Cathedral, Bishop’s Court Hill, St. Michael",
+  "interment": "Coral Ridge Memorial Gardens, The Ridge, Christ Church",
+  "family": [
+   "Son of the late Grace Rock and Jerome King.",
+   "Beloved husband of Sonia Blackman.",
+   "Devoted father of David Sterling (USA), Josée and Jheri Blackman.",
+   "Proud grandfather of Terrell, Crystal and David Sterling all of the USA.",
+   "Cherished brother of Walter Durant, Ronald and Winston Blackman and the late Robert Blackman",
+   "Nephew of Esmay Blackman",
+   "Dearest uncle of Renee, Dracina, Chad, Mia, Michelle, and Nicholas Blackman.",
+   "Cousin of Faustin Blackman, Eleanor “Pat” and Roderick “Roddy” Marshall and the late Frank Blackman, Trevor “Farmer”, Anthony “Reds”, Samuel “Sam”, and James “Jimmy” Marshall.",
+   "Brother-in-law of Mark Walters.",
+   "Friend of Frank and Ronald Odle and family, Alva Trotman, The People’s Cathedral Church family and many others too numerous to mention."
+  ],
+  "source": "portal",
+  "livestream": {
+   "label": "KD34 Streaming Services",
+   "url": "https://kd34dstreamingservices.live/David-Blackman"
+  },
+  "serviceNotes": [
+   "David will repose for viewing at Two Sons Funeral Home, Bush Hall, St. Michael on Thursday December 18th from 4:00pm until 6:00pm"
+  ]
+ },
+ {
   "slug": "seeram-pancham",
   "name": "Seeram Pancham",
   "aka": "Dave",
