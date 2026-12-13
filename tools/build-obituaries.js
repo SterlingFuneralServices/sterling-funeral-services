@@ -645,7 +645,14 @@ fs.writeFileSync(
 
 const indexPath = path.join(root, "obituaries.html");
 let index = fs.readFileSync(indexPath, "utf8");
-const grid = `<div class="obituary-grid">\n${people.map(card).join("\n")}\n</div>`;
+// Keep Barker immediately after Blackman as requested by Sterling, without changing service dates or other card ordering.
+const gridPeople = people.slice();
+const barkerIndex = gridPeople.findIndex(p => p.slug === "rudolph-sinclair-barker");
+if (barkerIndex !== -1 && gridPeople.some(p => p.slug === "david-theodore-blackman")) {
+  const [barker] = gridPeople.splice(barkerIndex, 1);
+  gridPeople.splice(gridPeople.findIndex(p => p.slug === "david-theodore-blackman") + 1, 0, barker);
+}
+const grid = `<div class="obituary-grid">\n${gridPeople.map(card).join("\n")}\n</div>`;
 // \r?\n so this still matches when git checks the file out with CRLF endings
 const gridBlock = /<div class="obituary-grid">[\s\S]*?\r?\n<\/div>\r?\n<\/section>/;
 if (!gridBlock.test(index)) throw new Error("obituary-grid block not found in obituaries.html");
