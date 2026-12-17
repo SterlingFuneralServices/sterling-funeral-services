@@ -1,5 +1,20 @@
 [
  {
+  "slug": "kathleen-verona-worrell",
+  "name": "Kathleen Verona Worrell",
+  "age": 74,
+  "address": "Mount Hillaby, St. Andrew",
+  "occupation": "Retired seamstress",
+  "born": "1952-05-16",
+  "died": "2026-11-29",
+  "diedText": "Sunday, November 29th, 2026",
+  "service": "Monday, December 14th, 2026",
+  "venue": "Graveside St. Andrew Parish Churchyard",
+  "interment": "St. Andrew Parish Churchyard",
+  "family": [],
+  "source": "portal"
+ },
+ {
   "slug": "philip-randolph-walkes",
   "name": "Philip Randolph Walkes",
   "age": 77,
