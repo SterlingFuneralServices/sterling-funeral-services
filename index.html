@@ -117,7 +117,7 @@
 <img src="images/Sterling%E2%80%99s%20Elegant%20Christmas%20Greeting.png" alt="Merry Christmas and a prosperous New Year from the management and staff of Sterling Funeral Services. May those spending their first Christmas without a loved one find comfort in the memories they hold dear.">
 </dialog>
 <script>
-(function(){var d=document.getElementById('christmas-greeting');if(Date.now()>=Date.parse('2027-01-03T00:00:00-04:00'))return;try{if(sessionStorage.getItem('sterlingChristmas2026'))return;}catch(e){}var img=d.querySelector('img');function show(){if(!img.naturalWidth||!d.showModal)return;d.showModal();try{sessionStorage.setItem('sterlingChristmas2026','1');}catch(e){}}if(img.complete)show();else img.addEventListener('load',show,{once:true});})();
+(function(){var d=document.getElementById('christmas-greeting');if(Date.now()>=Date.parse('2027-01-03T00:00:00-04:00'))return;var img=d.querySelector('img');function show(){if(!img.naturalWidth||!d.showModal)return;d.showModal();}if(img.complete)show();else img.addEventListener('load',show,{once:true});})();
 </script>
 </body>
 </html>
